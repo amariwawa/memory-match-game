@@ -24,11 +24,11 @@ const Card: React.FC<CardProps> = ({ card, onCardClick, isDisabled }) => {
 
   const getSymbolClasses = (): string => {
     if (card.isMatched) {
-      return 'text-white text-4xl md:text-5xl animate-pulse font-light italic';
+      return 'text-blue-900 text-4xl md:text-5xl animate-pulse font-light italic';
     }
     
     if (card.isFlipped) {
-      return 'text-white text-4xl md:text-5xl font-light italic';
+      return 'text-blue-900 text-4xl md:text-5xl font-light italic';
     }
     
     return 'text-white text-2xl md:text-3xl';
